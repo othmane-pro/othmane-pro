@@ -32,21 +32,11 @@ othmane@kali:~$ cat /var/log/current_status.log
 
 <div align="center">
 
-<img alt="Core languages" src="https://img.shields.io/badge/CORE_LANGUAGES-00843D?style=for-the-badge" />
+<p><img alt="Core languages" src="https://img.shields.io/badge/CORE_LANGUAGES-00843D?style=for-the-badge" /><br /><img alt="Java, Kotlin, C++, Python" src="https://skillicons.dev/icons?i=java,kotlin,cpp,py" /></p>
 
-<img alt="Java, Kotlin, C++, Python" src="https://skillicons.dev/icons?i=java,kotlin,cpp,py" />
+<p><img alt="Mobile, security and tools" src="https://img.shields.io/badge/MOBILE,_SECURITY_AND_TOOLS-00695C?style=for-the-badge" /><br /><img alt="Android Studio, Gradle, Kali Linux, Linux, Bash, Git, GitHub" src="https://skillicons.dev/icons?i=androidstudio,gradle,kali,linux,bash,git,github" /></p>
 
-<br />
-
-<img alt="Mobile, security and tools" src="https://img.shields.io/badge/MOBILE,_SECURITY_AND_TOOLS-00695C?style=for-the-badge" />
-
-<img alt="Android Studio, Gradle, Kali Linux, Linux, Bash, Git, GitHub" src="https://skillicons.dev/icons?i=androidstudio,gradle,kali,linux,bash,git,github" />
-
-<br />
-
-<img alt="Web technologies" src="https://img.shields.io/badge/WEB_TECHNOLOGIES-00843D?style=for-the-badge" />
-
-<img alt="HTML, CSS, JavaScript, jQuery" src="https://skillicons.dev/icons?i=html,css,js,jquery" />
+<p><img alt="Web technologies" src="https://img.shields.io/badge/WEB_TECHNOLOGIES-00843D?style=for-the-badge" /><br /><img alt="HTML, CSS, JavaScript, jQuery" src="https://skillicons.dev/icons?i=html,css,js,jquery" /></p>
 
 </div>
 
