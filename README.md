@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" alt="Othmane Lemrabet - Software Engineering Student, Android Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:00843D,100:003B36&height=260&section=header&text=Othmane%20Lemrabet&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Android%20Developer&descSize=20&descAlignY=58" />
+<img width="100%" alt="Othmane Lemrabet - Software Engineering Student, Android Developer, Bug Bounty Hunting & Web Security Testing" src="https://capsule-render.vercel.app/api?type=waving&color=0:00843D,100:003B36&height=260&section=header&text=Othmane%20Lemrabet&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Android%20Developer&descSize=20&descAlignY=58" />
 
-<img alt="Building Android apps with Kotlin. Learning cybersecurity on HackTheBox. Exploring web development and AI." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00E676&center=true&vCenter=true&width=600&height=60&lines=Building+Android+apps+with+Kotlin;Learning+cybersecurity+on+HackTheBox;Exploring+web+development+and+AI" />
+<img alt="Building Android apps with Kotlin. Exploring cybersecurity, web development and AI." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00E676&center=true&vCenter=true&width=600&height=60&lines=Building+Android+apps+with+Kotlin;Learning+cybersecurity+on+HackTheBox;Exploring+web+development+and+AI" />
 
 </div>
 
@@ -16,13 +16,13 @@ othmane@kali:~$ ./fetch_profile.sh
     .--------.      User:     Othmane Lemrabet
     | >_     |      Role:     Software Engineering Student
     |        |      School:   SDUST
-    |        |      Focus:    Android Development
+    |        |      Focus:    Android Development, Ethical Hacking Bug Bounty
     '--------'      Stack:    Kotlin & Jetpack Compose
      __|__|__       Also:     Cybersecurity, Web, AI
 
 othmane@kali:~$ cat /var/log/current_status.log
 [INFO] Building OthmaniFit, a fitness and nutrition tracker.
-[INFO] Practicing networking and nmap in HackTheBox labs.
+[INFO] Practicing networking and  penetration test in HackTheBox labs.
 [INFO] Exploring web development and AI.
 ```
 
